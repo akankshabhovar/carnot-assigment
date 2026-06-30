@@ -4,8 +4,8 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 
 # File Paths
-VEHICLES_CSV_PATH = BASE_DIR / "vehicles.csv"
-PINGS_CSV_PATH = BASE_DIR / "pings.csv"
+VEHICLES_CSV_PATH = BASE_DIR / "docs" / "vehicles.csv"
+PINGS_CSV_PATH = BASE_DIR / "docs" / "pings.csv"
 
 # Odometer Data Cleaning Settings
 # These values represent invalid telemetry sensor signals and will be filtered out.
